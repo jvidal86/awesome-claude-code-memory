@@ -31,6 +31,7 @@ Hook-driven projects that give Claude Code persistent memory across sessions.
 | [raoulbia-ai/claude-recall](https://github.com/raoulbia-ai/claude-recall) | 5 | SQLite | Pattern matching | **Description:** Correction-focused memory — no vectors, pattern matching only.<br>**Innovation:** Classifies user feedback as corrections via Haiku + regex. |
 | [yuvalsuede/memory-mcp](https://github.com/yuvalsuede/memory-mcp) | 85 | JSON + CLAUDE.md | Confidence rank | **Description:** Two-tier memory at ~$0.05/day.<br>**Innovation:** Top ~150 lines ranked by confidence in CLAUDE.md, full store in .memory/state.json. |
 | [memvid/claude-brain](https://github.com/memvid/claude-brain) | 318 | Single `.mv2` file | Vector | **Description:** Native Rust, sub-millisecond ops, no DB dependency.<br>**Innovation:** Portable single `.mv2` file you can git commit. |
+| [ReMynd](https://github.com/move37-com/remynd-mcp) | - | - | - | Local photographic memory for your Mac and your AI agents. |
 
 ## Graph-Based Memory
 
